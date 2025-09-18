@@ -1,0 +1,7 @@
+step1: created a vpc with CIDR 10.0.0.0/16
+step2: created a public and private subnet
+step3: created a internet gateway and attached to vpc
+step4: created a route table 
+step5: attached the route table with public subnet 
+step6: created a EC2 instance and changed the network settings with created vpc and public subnet
+step7: launched the EC2 instance
